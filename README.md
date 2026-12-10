@@ -4,12 +4,13 @@ Milestone 4 adds a dynamic project filter to my Milestone 3 portfolio and retain
 
 ## Pages and files
 
-- `index.html` — Home and learning areas.
+- `index.html` — Home, learning areas, and a live GitHub profile summary.
 - `projects.html` — Featured work and skills.
 - `about.html` — About, goals, contact information, and contact form.
 - `styles.css` — Shared palette, typography, spacing, responsive layouts, and interaction states.
 - `projects.js` — Dynamic project filters, pressed states, and an announced result count.
 - `contact.js` — Client-side validation, error summary, and email draft preview.
+- `github-profile.js` — Public GitHub API request, keyboard-operable refresh, and status messages.
 
 All pages use the same stylesheet, Poppins headings, Open Sans body text, and Arial fallbacks. Older `[1]` files are archival copies and are not linked from the site.
 
@@ -19,7 +20,7 @@ All pages use the same stylesheet, Poppins headings, Open Sans body text, and Ar
 2. **Form validation:** On About & Contact, submit Review message with empty fields. `contact.js` prevents submission, displays inline messages linked with `aria-describedby`, sets `aria-invalid`, and focuses a linked error summary. Whitespace-only values and malformed emails are rejected. After an attempted submission, input events revalidate fields and clear corrected errors automatically. Valid input opens a review panel with an encoded email-draft link; the site never claims to have sent an email.
 3. **Keyboard accessibility:** Tab and Shift+Tab move among controls; Enter and Space activate native buttons. Error-summary links focus the matching fields. The review panel receives focus after validation succeeds. Visible focus outlines and normal document order are retained.
 
-The optional API bonus is not included.
+4. **Public API bonus:** The Home page fetches public repository and follower counts from the GitHub REST API for `balgassimu-byte`. A status region announces the result or a fetch error, and the GitHub profile link stays available if the API is unreachable.
 
 ### Verification
 
