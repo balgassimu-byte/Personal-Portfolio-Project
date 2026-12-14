@@ -10,6 +10,7 @@ if (projectFilters) {
 
   // Show the controls only when the interaction is ready; all cards work without JS.
   projectFilters.hidden = false;
+  projectCount.textContent = `Showing all ${projects.length} projects.`;
   projectCount.hidden = false;
 
   projectFilters.addEventListener('click', (event) => {
